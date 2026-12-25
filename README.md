@@ -2,15 +2,12 @@ Tea Shop – React + Vite + TailwindCSS:
 
 Welcome to  “Tea Shop”, a responsive and stylish front-end project built with **React**, **Vite**, and **TailwindCSS**. This app features beautiful typography using Google Fonts and includes responsive design for all screen sizes.
 
-Live Demo:
-[View the Live Site](https://github.com/Gayand-soul/Ecommerce-TeaShop)
-
 Technologies Used:
-- ⚛️ React
-- ⚡ Vite
-- 🎨 Tailwind CSS
-- 🔤 Google Fonts (Cormorant SC)
-- 🖼️ Responsive design with mobile-first layout
+-  React
+-  Vite
+-  Tailwind CSS
+-  Google Fonts (Cormorant SC)
+-  Responsive design with mobile-first layout
 
  Installation:
  1. Clone the repository: git clone https://github.com/Gayand-soul/Ecommerce-TeaShop.git
